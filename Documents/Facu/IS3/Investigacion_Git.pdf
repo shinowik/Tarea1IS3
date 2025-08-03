@@ -1,0 +1,21 @@
+Git: Sistema de Control de Versiones Distribuido
+1. ¿Qué es Git?
+Git es un software de control de versiones distribuido que permite gestionar proyectos de manera eficiente. Fue creado por Linus Torvalds en 2005 para manejar el desarrollo del kernel de Linux.
+2. Características principales:
+•	Control de versiones distribuido: cada usuario tiene una copia completa del repositorio.
+•	Seguimiento de cambios: registra cada modificación con fecha, autor y descripción.
+•	Ramas (branches): permite trabajar en paralelo sin afectar la versión principal.
+•	Fusión (merge): combina los cambios de diferentes ramas.
+3. Ventajas:
+•	Trabajar sin conexión a internet.
+•	Historial completo y seguro.
+•	Integración con plataformas como GitHub, GitLab y Bitbucket.
+4. Instalación de Git:
+•	Descargar desde: https://git-scm.com
+•	Seguir el asistente de instalación para Windows, Mac o Linux.
+5. Comandos básicos:
+•	git init – Crear un repositorio.
+•	git add . – Agregar archivos al staging.
+•	git commit -m "Mensaje" – Guardar cambios.
+•	git log – Ver historial de cambios.
+
